@@ -15,7 +15,12 @@ export default function HeroBanner() {
           ))}
         </h2>
 
-        <ul className="banner__districts" data-aos="fade-up" data-aos-delay="300" aria-label="Areas we serve">
+        <ul
+          className="banner__districts"
+          data-aos="fade-up"
+          data-aos-delay="300"
+          aria-label="Areas we serve"
+        >
           {DISTRICTS.map((district) => (
             <li key={district}>{district}</li>
           ))}
