@@ -1,0 +1,23 @@
+.page-hero__eyebrow {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-gold-bright);
+}
+
+.page-hero__title {
+  max-width: 18ch;
+  margin-bottom: var(--space-5);
+  font-size: clamp(2rem, 1.35rem + 2.9vw, 3.6rem);
+}
+
+.page-hero__title span {
+  color: var(--color-gold-bright);
+}
+
+.page-hero__lead {
+  max-width: 55ch;
+  font-size: var(--text-lg);
+  color: var(--color-on-dark);
+}

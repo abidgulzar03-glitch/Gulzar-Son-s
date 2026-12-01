@@ -1,0 +1,12 @@
+.cta-banner {
+  text-align: center;
+}
+
+.cta-banner h2 {
+  margin-bottom: var(--space-3);
+}
+
+.cta-banner p {
+  margin-bottom: var(--space-6);
+  color: var(--color-on-dark);
+}

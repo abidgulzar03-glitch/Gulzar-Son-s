@@ -1,0 +1,101 @@
+.floating {
+  position: fixed;
+  right: max(var(--space-4), env(safe-area-inset-right));
+  bottom: max(var(--space-4), env(safe-area-inset-bottom));
+  z-index: var(--z-float);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  pointer-events: none;
+}
+
+.floating__button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  color: var(--color-white);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: transform var(--duration);
+}
+
+.floating__button:active {
+  transform: scale(0.95);
+}
+
+.floating__button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  animation: floating-pulse 2s ease-out 3;
+}
+
+.floating__button--instagram {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+
+.floating__button--instagram::after {
+  background: rgba(214, 36, 159, 0.5);
+}
+
+.floating__button--call {
+  background: #1a73e8;
+}
+
+.floating__button--call::after {
+  background: rgba(26, 115, 232, 0.55);
+  animation-delay: 0.2s;
+}
+
+.floating__button--whatsapp {
+  background: #25d366;
+}
+
+.floating__button--whatsapp::after {
+  background: rgba(37, 211, 102, 0.6);
+  animation-delay: 0.4s;
+}
+
+@keyframes floating-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  to {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+@media (hover: hover) {
+  .floating__button:hover {
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 900px) {
+  .floating {
+    right: max(var(--space-3), env(safe-area-inset-right));
+    bottom: max(var(--space-3), env(safe-area-inset-bottom));
+    flex-direction: row;
+    gap: var(--space-2);
+  }
+
+  .floating__button {
+    width: var(--tap-size);
+    height: var(--tap-size);
+  }
+
+  .floating__button svg {
+    width: 22px;
+    height: 22px;
+  }
+}

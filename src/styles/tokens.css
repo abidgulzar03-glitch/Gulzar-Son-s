@@ -1,0 +1,72 @@
+:root {
+  --color-gold: #b9975b;
+  --color-gold-bright: #cf9a5c;
+  --color-gold-dark: #8a6a2e;
+  --color-wood: #6b4226;
+  --color-wood-dark: #3f2a1a;
+  --color-cream: #f6f1ea;
+  --color-sand: #efe8dc;
+  --color-ink: #1f1a16;
+  --color-muted: #6f665c;
+  --color-line: #e2d8cc;
+  --color-white: #ffffff;
+  --color-black: #0a0a0a;
+  --color-on-dark: #d9cfc2;
+  --color-danger: #ffd1d1;
+  --color-success: #c8f7d0;
+
+  --gradient-gold: linear-gradient(180deg, #c9a24b, #8a6a2e);
+
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-body: Georgia, "Times New Roman", serif;
+  --font-ui: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: clamp(0.95rem, 0.91rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.05rem, 0.98rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.35rem, 1.15rem + 0.9vw, 2rem);
+  --text-2xl: clamp(1.65rem, 1.3rem + 1.6vw, 2.5rem);
+  --text-display: clamp(2.1rem, 1.35rem + 3.6vw, 4.5rem);
+
+  --tracking-wide: 0.12em;
+  --tracking-wider: clamp(0.14em, 0.08em + 0.5vw, 0.3em);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --gutter: clamp(1rem, 5vw, 2.5rem);
+  --section-y: clamp(3.5rem, 8vw, 6.25rem);
+  --container: 1240px;
+  --container-narrow: 1040px;
+  --container-text: 760px;
+
+  --nav-height: 80px;
+  --tap-size: 44px;
+
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 8px 30px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 20px 45px rgba(0, 0, 0, 0.2);
+
+  --duration: 0.25s;
+
+  --z-float: 900;
+  --z-nav: 1000;
+  --z-lightbox: 1100;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 68px;
+  }
+}

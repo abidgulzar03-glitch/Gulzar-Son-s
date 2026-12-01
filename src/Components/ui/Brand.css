@@ -1,0 +1,54 @@
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.brand__mark {
+  padding-right: 6px;
+  font-size: 1.75rem;
+  line-height: 1;
+  letter-spacing: -6px;
+  background: var(--gradient-gold);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand__name {
+  margin-top: 2px;
+  font-size: var(--text-sm);
+  color: var(--color-gold-dark);
+  white-space: nowrap;
+}
+
+.brand__tagline {
+  font-family: var(--font-body);
+  font-size: 0.5625rem;
+  font-style: italic;
+  letter-spacing: 5px;
+  color: #777;
+}
+
+.brand--dark .brand__name {
+  color: var(--color-gold);
+}
+
+.brand--dark .brand__tagline {
+  color: #aaa;
+}
+
+@media (max-width: 640px) {
+  .brand__mark {
+    font-size: 1.5rem;
+  }
+
+  .brand__name {
+    font-size: 0.8125rem;
+  }
+
+  .brand__tagline {
+    font-size: 0.5rem;
+  }
+}
